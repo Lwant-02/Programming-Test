@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "../components/ui/button";
-import { User, GraduationCap, Store } from "lucide-react";
+import { User, GraduationCap, Store, ArrowLeft } from "lucide-react";
 import {
   Card,
   CardHeader,
@@ -14,6 +14,7 @@ import { CommonFields } from "../components/forms/CommonFields";
 import { GeneralUserForm } from "../components/forms/GeneralUserForm";
 import { StudentForm } from "../components/forms/StudentForm";
 import { StoreForm } from "../components/forms/StoreForm";
+import { Link } from "react-router-dom";
 
 type MemberType = "general" | "student" | "store" | null;
 
@@ -232,6 +233,13 @@ export const MemberRegistrationPage = () => {
           )}
         </AnimatePresence>
       </motion.div>
+      <Link
+        to="/"
+        className="flex justify-center items-center mt-7 hover:underline"
+      >
+        <ArrowLeft className="size-4" />
+        Back to Home
+      </Link>
     </div>
   );
 };

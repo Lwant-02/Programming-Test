@@ -1,5 +1,7 @@
 import { motion, useInView } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import { useRef } from "react";
+import { Link } from "react-router-dom";
 
 export const RecipePage = () => {
   const titleRef = useRef(null);
@@ -214,6 +216,10 @@ export const RecipePage = () => {
           >
             Recipes
           </motion.div>
+          <Link to="/member-registration" className="text-lg hover:underline">
+            Book Registration
+            <ArrowRight className="inline-block ml-1" />
+          </Link>
         </motion.div>
 
         <motion.div
